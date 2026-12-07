@@ -9,14 +9,17 @@ Rust: no account, no cloud and no network are needed to run a session, and the
 players' view is a published snapshot, so the projector never shows the DM's
 working document.
 
+The repositories are private while the product is finished; the names below
+say what each one is for.
+
 | Repository | What it is |
 |---|---|
-| [planeweaver-core](https://github.com/planeweaver-app/planeweaver-core) | the shared Rust core: the map document, fog of war, the draw list, the wgpu renderer, the store and the extension boundary |
-| [planeweaver-desktop](https://github.com/planeweaver-app/planeweaver-desktop) | the desktop client: a GPUI window over that projection, with platform capture, casting and packaging |
-| [planeweaver-server](https://github.com/planeweaver-app/planeweaver-server) | an optional, self-hostable backend and the WebAssembly web client; a stub today, and not needed to play |
-| [planeweaver-mobile](https://github.com/planeweaver-app/planeweaver-mobile) | the Android and iOS companions over the same core through UniFFI; an early scaffold |
-| [planeweaver-extensions](https://github.com/planeweaver-app/planeweaver-extensions) | the guest SDK samples, the ABI fixture and the extension catalogue; one entry so far |
-| [planeweaver-landing](https://github.com/planeweaver-app/planeweaver-landing) | the website and catalogue build; private, and not deployed |
+| `planeweaver-core` | the shared Rust core: the map document, fog of war, the draw list, the wgpu renderer, the store and the extension boundary |
+| `planeweaver-desktop` | the desktop client: a GPUI window over that projection, with platform capture, casting and packaging |
+| `planeweaver-server` | an optional, self-hostable backend and the WebAssembly web client; a stub today, and not needed to play |
+| `planeweaver-mobile` | the Android and iOS companions over the same core through UniFFI; an early scaffold |
+| `planeweaver-extensions` | the guest SDK samples, the ABI fixture and the extension catalogue; one entry so far |
+| `planeweaver-landing` | the website and catalogue build; private, and not deployed |
 
 The web platform, the mobile companions and the extension catalogue are early:
 the first is a stub, the second has not run on a device, and the catalogue
@@ -32,12 +35,11 @@ finished; this page will say so when that changes.
 
 ## Licence
 
-The application repositories are AGPL-3.0-or-later; each carries its own
-`LICENSE`. The guest SDK is Apache-2.0
-([its licence](https://github.com/planeweaver-app/planeweaver-core/blob/main/crates/pw-extension-sdk/LICENSE)),
-and so is the extensions repository, so a third-party extension can keep its
-own terms. The artwork is CC BY 4.0
-([notice](https://github.com/planeweaver-app/planeweaver-desktop/blob/main/assets/branding/README.md));
-the name Planeweaver and its icon stay trademarks of the project.
+The application repositories are AGPL-3.0-or-later, each with its own
+`LICENSE`. The guest SDK (`pw-extension-sdk`, in `planeweaver-core`) is
+Apache-2.0, and so is the extensions repository, so a third-party extension
+can keep its own terms. The artwork is CC BY 4.0; its notice is
+`assets/branding/README.md` in the desktop repository. The name Planeweaver and
+its icon stay trademarks of the project.
 
 Follow the work in the repositories themselves; there is no other channel.
